@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website arikel</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+@media (max-width: 600px) {
+  h2 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .cerita {
+    padding: 15px !important;
+  }
+}
+</style>
+</head>
+<body class="cover bg-danger-subtle" style="  font-family: Arial, Helvetica, sans-serif; background: linear-gradient(to right, #ff9a9e, #fad0c4); height: 100vh; ">
+    <div class="awal" style="margin-bottom: 50px;text-align: center; padding: 10px; background-color: palevioletred;">
+      <!-- <div class="judul  bg-danger-subtle" style="border: 2px solid black; width: 500px; margin: auto; padding: 10px; border-radius: 15px;"> -->
+        <div class="judul bg-danger-subtle" style="border: 2px solid black; width: 500px;  margin: auto; padding: 10px; border-radius: 15px;  height: 70px;">
+   <h2 style="font-size: 20px;">RAISYAH MATDIANTY</h2>
+   <h2 style="font-size: 20px;">X TKJ 1</h2>
+      </div>
+    </div>
+   <br>
+
+ <div class="cerita" style="text-align: center; border-radius: 20px; border: 2px solid black; width: 880px; height: auto; margin: auto; padding: 40px; box-shadow: 10px 10px 10px ; margin-bottom: 40px; background-color: white;"> 
+  <!-- <div class="cerita" style="text-align: center; border-radius: 20px; border: 2px solid black; max-width: 880px; width: 90%; margin: auto; padding: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); margin-bottom: 40px; background-color: white;"> -->
+    <h2 style="padding: 20px;">📖 Cerita singkat <br>Di Antara Dua Keyakinan</h2>
+    <p style="text-align: justify;">Mereka ketemu secara nggak sengaja di depan lapangan futsal sekolah. Dari awal cuma saling papasan,
+         lama-lama jadi sering ngobrol, ketawa bareng, sampai akhirnya sadar… perasaan itu tumbuh.
+    </p>
+     <p style="text-align: justify;"> iraa suka cara dia memperhatikan hal-hal kecil. Dia juga suka gimana iraa selalu bisa bikin hari dia lebih ringan. 
+        Semuanya terasa pas—sampai
+         mereka sadar ada satu hal yang nggak bisa dianggap sepele: mereka berbeda agama.</p>
+         <p style="text-align: justify;">Awalnya mereka coba pura-pura nggak peduli. Selama masih bisa bareng, kenapa harus mikirin itu? Tapi makin lama, kenyataan itu makin terasa berat. 
+            Obrolan mereka mulai berubah—dari yang awalnya penuh tawa, jadi penuh tanda tanya.Dia diam. Bukan karena nggak cinta, tapi justru karena terlalu cinta, dia jadi takut menyakiti.
+Mereka tahu, hubungan ini bukan cuma tentang mereka berdua. Ada keluarga, ada keyakinan, ada masa depan yang nggak bisa dipaksa.</p>
+<p style="text-align: justify;">Akhirnya, mereka sama-sama tidak ingin saling melepaskan jadinya mereka meneruskan hubungan mereka sampai takdir yang menentukan kemana arah 
+    hubungan mereka.
+</p>
+ </div>
+ <div class="footer" style=" text-align: center; padding: 15px; color: black;">
+    <p>© 2026 Raisyah Mardianty <br> cerita singkat</p>
+ </div>
+
+
+<script>
+function ubahWarna() {
+  const paragraf = document.querySelectorAll(".cerita p");
+  const warna = ["pink", "blue", "violet", "purple"];
+
+  paragraf.forEach((p, index) => {
+    p.style.color = warna[index % warna.length];
+  });
+}
+window.onload = ubahWarna;
+
+const paragraf = document.querySelectorAll(".cerita p");
+
+paragraf.forEach((p) => {
+  
+  p.addEventListener("mouseenter", function() {
+    p.style.transform = "scale(1.05)";
+    p.style.transition = "0.3s";
+  });
+
+  p.addEventListener("mouseleave", function() {
+    p.style.transform = "scale(1)";
+  });
+});
+
+</script>
+
+</body>
+</html>
